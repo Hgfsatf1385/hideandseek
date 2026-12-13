@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- trunk -->
+    <path android:fillColor="#92400E" android:pathData="M47,60h14v22h-14z"/>
+    <!-- face peeking from behind the tree -->
+    <path android:fillColor="#FFD7A8" android:pathData="M70,52a11,11 0,1 1,-0.1 0z"/>
+    <path android:fillColor="#1F2937" android:pathData="M70,59a2.2,2.2 0,1 1,-0.1 0z M76,59a2.2,2.2 0,1 1,-0.1 0z"/>
+    <!-- leaves -->
+    <path android:fillColor="#16A34A"
+        android:pathData="M50,24a17,17 0,1 1,-0.1 0z M39,39a15,15 0,1 1,-0.1 0z M54,42a15,15 0,1 1,-0.1 0z"/>
+    <path android:fillColor="#4ADE80" android:pathData="M45,31a7,7 0,1 1,-0.1 0z"/>
+</vector>
